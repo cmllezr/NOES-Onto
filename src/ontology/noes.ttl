@@ -19,21 +19,21 @@
 @base <https://w3id.org/pmd/noes/> .
 
 <https://w3id.org/pmd/noes/> rdf:type owl:Ontology ;
-                              owl:versionIRI <https://w3id.org/pmd/noes/releases/2026-12-01/noes.ttl> ;
+                              owl:versionIRI <https://w3id.org/pmd/noes/releases/2026-12-02/noes.ttl> ;
                               dcterms:created "2025-06-01                                  "^^xsd:date ;
                               dcterms:creator <https://orcid.org/0009-0003-1503-4422> ;
                               dcterms:description "NOES-Onto is an application-level ontology based on PMDco  3.0 that focuses on the semantic modelling of Process-Structure-Property dependencies in non-oriented electrical sheets." ;
                               dcterms:identifier "https://doi.org/10.5281/zenodo.XXXXXXX      " ;
-                              dcterms:issued "2026-12-01"^^xsd:date ;
+                              dcterms:issued "2026-12-02"^^xsd:date ;
                               dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
-                              dcterms:modified "2026-12-01"^^xsd:date ;
+                              dcterms:modified "2026-12-02"^^xsd:date ;
                               dcterms:publisher <https://ror.org/04hm8eb66> ;
                               dcterms:source co: ;
                               dcterms:title "NOES-Onto: Nonoriented Electrical Steel Ontology" ;
                               <http://purl.org/ontology/bibo/status> "stable" ;
                               <http://purl.org/vocab/vann/preferredNamespacePrefix> "noes" ;
                               <http://purl.org/vocab/vann/preferredNamespaceUri> "https://w3id.org/pmd/noes/" ;
-                              owl:versionInfo "2026-12-01" .
+                              owl:versionInfo "2026-12-02" .
 
 #################################################################
 #    Annotation properties
@@ -9351,7 +9351,7 @@ co:PMD_0025037 rdf:type owl:Class ;
                                                             owl:onClass [ owl:intersectionOf ( obo:BFO_0000001
                                                                                                [ rdf:type owl:Restriction ;
                                                                                                  owl:onProperty obo:RO_0000086 ;
-                                                                                                 owl:someValuesFrom co:PMD_0080019
+                                                                                                 owl:someValuesFrom co:PMD_0040001
                                                                                                ]
                                                                                              ) ;
                                                                           rdf:type owl:Class
@@ -9363,7 +9363,7 @@ co:PMD_0025037 rdf:type owl:Class ;
                                                             owl:onClass [ owl:intersectionOf ( obo:BFO_0000001
                                                                                                [ rdf:type owl:Restriction ;
                                                                                                  owl:onProperty obo:RO_0000086 ;
-                                                                                                 owl:someValuesFrom co:PMD_0080019
+                                                                                                 owl:someValuesFrom co:PMD_0040001
                                                                                                ]
                                                                                              ) ;
                                                                           rdf:type owl:Class
@@ -9378,7 +9378,7 @@ co:PMD_0025037 rdf:type owl:Class ;
                                  owl:someValuesFrom [ owl:intersectionOf ( obo:BFO_0000001
                                                                            [ rdf:type owl:Restriction ;
                                                                              owl:onProperty obo:RO_0000086 ;
-                                                                             owl:someValuesFrom co:PMD_0080019
+                                                                             owl:someValuesFrom co:PMD_0040001
                                                                            ]
                                                                          ) ;
                                                       rdf:type owl:Class
@@ -9389,7 +9389,7 @@ co:PMD_0025037 rdf:type owl:Class ;
                                  owl:someValuesFrom [ owl:intersectionOf ( obo:BFO_0000001
                                                                            [ rdf:type owl:Restriction ;
                                                                              owl:onProperty obo:RO_0000086 ;
-                                                                             owl:someValuesFrom co:PMD_0080019
+                                                                             owl:someValuesFrom co:PMD_0040001
                                                                            ]
                                                                          ) ;
                                                       rdf:type owl:Class
@@ -9513,6 +9513,37 @@ co:PMD_0025040 rdf:type owl:Class ;
                rdfs:label "length number density"@en ;
                skos:definition "a relational quality expressing a count of a part in relation to the length of the whole"@en ;
                skos:example "number of dislocations per reference length"@en .
+
+
+###  https://w3id.org/pmd/co/PMD_0025041
+co:PMD_0025041 rdf:type owl:Class ;
+               owl:equivalentClass [ owl:intersectionOf ( co:PMD_0020101
+                                                          [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
+                                                                                   owl:onProperty obo:RO_0002503 ;
+                                                                                   owl:someValuesFrom co:PMD_0020233
+                                                                                 ]
+                                                                                 [ rdf:type owl:Restriction ;
+                                                                                   owl:onProperty co:PMD_0025999 ;
+                                                                                   owl:someValuesFrom co:PMD_0000857
+                                                                                 ]
+                                                                               ) ;
+                                                            rdf:type owl:Class
+                                                          ]
+                                                        ) ;
+                                     rdf:type owl:Class
+                                   ] ;
+               rdfs:subClassOf co:PMD_0020101 ,
+                               co:PMD_0023004 ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty obo:RO_0002503 ;
+                                 owl:someValuesFrom co:PMD_0020233
+                               ] ,
+                               [ rdf:type owl:Restriction ;
+                                 owl:onProperty co:PMD_0025999 ;
+                                 owl:someValuesFrom co:PMD_0000857
+                               ] ;
+               rdfs:label "dislocation density"@en ;
+               skos:definition "dislocation density is a fraction property between dislocation lengths per unit volume"@en .
 
 
 ###  https://w3id.org/pmd/co/PMD_0025997
@@ -10534,8 +10565,8 @@ co:PMD_0080104 rdf:type owl:Class ;
 co:PMD_0080108 rdf:type owl:Class ;
                rdfs:subClassOf co:PMD_0020311 ,
                                co:PMD_0023004 ,
-                               _:genid1771 ,
-                               _:genid1777 ,
+                               _:genid1781 ,
+                               _:genid1787 ,
                                [ rdf:type owl:Restriction ;
                                  owl:onProperty obo:RO_0000052 ;
                                  owl:someValuesFrom co:PMD_0000001
@@ -10547,7 +10578,7 @@ co:PMD_0080108 rdf:type owl:Class ;
                skos:example "A cross-section of a loaded steel column bears a compressive stress of 150 MPa"@en ;
                co:PMD_0000060 "true"^^xsd:boolean .
 
-_:genid1771 owl:intersectionOf ( [ rdf:type owl:Restriction ;
+_:genid1781 owl:intersectionOf ( [ rdf:type owl:Restriction ;
                                     owl:onProperty obo:RO_0002328 ;
                                     owl:someValuesFrom co:PMD_0020200
                                   ]
@@ -10558,7 +10589,7 @@ _:genid1771 owl:intersectionOf ( [ rdf:type owl:Restriction ;
                                 ) ;
              rdf:type owl:Class .
 
-_:genid1777 owl:intersectionOf ( [ rdf:type owl:Restriction ;
+_:genid1787 owl:intersectionOf ( [ rdf:type owl:Restriction ;
                                     owl:onProperty obo:RO_0002328 ;
                                     owl:someValuesFrom co:PMD_0020352
                                   ]
@@ -10572,14 +10603,14 @@ _:genid1777 owl:intersectionOf ( [ rdf:type owl:Restriction ;
 [ rdf:type owl:Axiom ;
    owl:annotatedSource co:PMD_0080108 ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget _:genid1771 ;
+   owl:annotatedTarget _:genid1781 ;
    rdfs:comment "Mechanical view on stress"@en
  ] .
 
 [ rdf:type owl:Axiom ;
    owl:annotatedSource co:PMD_0080108 ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget _:genid1777 ;
+   owl:annotatedTarget _:genid1787 ;
    rdfs:comment "Thermodynamic view on stress"@en
  ] .
 
@@ -10587,14 +10618,14 @@ _:genid1777 owl:intersectionOf ( [ rdf:type owl:Restriction ;
 ###  https://w3id.org/pmd/co/PMD_0080116
 co:PMD_0080116 rdf:type owl:Class ;
                rdfs:subClassOf obo:BFO_0000019 ,
-                               _:genid1784 ;
+                               _:genid1794 ;
                obo:IAO_0000117 "Philipp von Hartrott" ;
                rdfs:comment "Every potential in physics is the same mathematical object — a partial derivative of energy with respect to its conjugate extensive quantity. The differences are only in which extensive quality you're considering."@en ;
                rdfs:label "potential"@en ;
                skos:definition "a partial derivative of energy with respect to its conjugate extensive quantity"@en ;
                co:PMD_0000060 "true"^^xsd:boolean .
 
-_:genid1784 owl:intersectionOf ( [ rdf:type owl:Restriction ;
+_:genid1794 owl:intersectionOf ( [ rdf:type owl:Restriction ;
                                     owl:onProperty obo:RO_0002328 ;
                                     owl:someValuesFrom co:PMD_0020142
                                   ]
@@ -10608,7 +10639,7 @@ _:genid1784 owl:intersectionOf ( [ rdf:type owl:Restriction ;
 [ rdf:type owl:Axiom ;
    owl:annotatedSource co:PMD_0080116 ;
    owl:annotatedProperty rdfs:subClassOf ;
-   owl:annotatedTarget _:genid1784 ;
+   owl:annotatedTarget _:genid1794 ;
    rdfs:comment """In field theories (e.g., gravity, electrostatics), the potential becomes a field ϕ(r⃗), and the force is recovered via:
 F=−∇ϕ(r⃗)F
 This is the spatial analogue: instead of asking \"how does energy change per unit carrier added?\", you ask \"how does energy change per unit carrier moved in space?\""""@en
@@ -18708,37 +18739,6 @@ noes:NOES_0000169 rdf:type owl:Class ;
                   rdfs:label "orientation distribution function section at phi2 = 0°"@en ;
                   skos:definition "orientation distribution function section at phi2 = 0° is a part of orientation distribution function which illustrates orientations distrubution at phi2 Euler angle value of 0°."@en ;
                   skos:editorialNote "Only relevant to cubic lattices" .
-
-
-###  https://w3id.org/pmd/noes/NOES_0000170
-noes:NOES_0000170 rdf:type owl:Class ;
-                  owl:equivalentClass [ owl:intersectionOf ( co:PMD_0020101
-                                                             [ owl:intersectionOf ( [ rdf:type owl:Restriction ;
-                                                                                      owl:onProperty obo:RO_0002503 ;
-                                                                                      owl:someValuesFrom co:PMD_0020233
-                                                                                    ]
-                                                                                    [ rdf:type owl:Restriction ;
-                                                                                      owl:onProperty co:PMD_0025999 ;
-                                                                                      owl:someValuesFrom co:PMD_0000857
-                                                                                    ]
-                                                                                  ) ;
-                                                               rdf:type owl:Class
-                                                             ]
-                                                           ) ;
-                                        rdf:type owl:Class
-                                      ] ;
-                  rdfs:subClassOf co:PMD_0020101 ,
-                                  co:PMD_0023004 ,
-                                  [ rdf:type owl:Restriction ;
-                                    owl:onProperty obo:RO_0002503 ;
-                                    owl:someValuesFrom co:PMD_0020233
-                                  ] ,
-                                  [ rdf:type owl:Restriction ;
-                                    owl:onProperty co:PMD_0025999 ;
-                                    owl:someValuesFrom co:PMD_0000857
-                                  ] ;
-                  rdfs:label "dislocation density"@en ;
-                  skos:definition "dislocation density is a relation property that represents average dislocation length per unit volume"@en .
 
 
 ###  https://w3id.org/pmd/noes/NOES_0000171
