@@ -93,6 +93,9 @@ $(IMPORTDIR)/pmdco_import.owl: $(MIRRORDIR)/pmdco.owl $(IMPORTDIR)/pmdco_terms.t
 			 --axioms SubPropertyChainOf \
 	  remove --term "https://w3id.org/pmd/co/PMD_0025999" \
 			 --axioms SubPropertyChainOf \
+	  remove --term-file $(IMPORTDIR)/pmdco_disjoint_shapes.txt \
+	         --axioms DisjointClasses \
+	         --trim false \
 	  $(ANNOTATE_CONVERT_FILE); \
 	fi
 
